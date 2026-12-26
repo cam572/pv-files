@@ -4,15 +4,15 @@ PRODID:-//Peak Vitality//Webinar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:pv-gut-webinar-20261119@peakvitalitydenver.com
-DTSTAMP:20261110T000000Z
-DTSTART:20261120T010000Z
-DTEND:20261120T023000Z
-SUMMARY:Free Class: The Truth About Gut Health\, Belly Fat & Fatigue
+UID:pv-gut-webinar-20270112@peakvitalitydenver.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T023000Z
+SUMMARY:Free Class: Why Your Gut Problems Keep Coming Back
 DESCRIPTION:Live with Dr. Dan Kellams.\n7 PM Central / 6 PM Mountain / 8 PM
   Eastern / 5 PM Pacific.\n\nYour personal join link is in your confirmatio
  n email from webinarinfo@webinarjam.net\, and in a text from Peak Vitality
-  if you opted in to texts. Search your inbox for "Gut Health" if you can't
+  if you opted in to texts. Search your inbox for "webinarjam" if you can't
   find it.
 LOCATION:Online - personal join link in your email or text
 BEGIN:VALARM
